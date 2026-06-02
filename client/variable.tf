@@ -1,0 +1,2 @@
+variable "devrg" {}
+variable "devstg" {}
